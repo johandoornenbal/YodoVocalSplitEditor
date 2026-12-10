@@ -2,6 +2,10 @@
 
 An Apple Silicon VST3 for finding breaths, clicks and other mouth noises on a REAPER vocal track. Review the detections and split the original items at the edges of the accepted ranges. The split pieces stay on the track for further editing.
 
+![YODO Vocal Split Editor showing breath, click, and mouth noise detections with their time ranges and confidence scores](docs/vocal-split-editor.png)
+
+*Plugin review screen after scanning a synthetic example.*
+
 ## Install on a Mac
 
 1. Close REAPER. Install the Xcode Command Line Tools with `xcode-select --install` and install CMake 3.22 or later, for example with `brew install cmake`.
